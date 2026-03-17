@@ -1,0 +1,39 @@
+@use "../abstract/variables" as v;
+
+.products{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+    gap: 20px;
+}
+
+.product{
+    background: white;
+    padding: 15px;
+    border-radius: v.$radius;
+    transition: 0.3s;
+
+    &:hover{
+        transform: translateY(-5px);
+    }
+
+    img{
+        width: 100px;
+        height: 150px;
+        object-fit: cover;
+        margin-bottom: 10px;
+    }
+
+    button{
+        margin-top: 10px;
+        background: v.$primary;
+        color: white;
+        border: none;
+        padding: 8px;
+        border-radius: v.$radius;
+        cursor: pointer;
+
+        &hover{
+            opacity: 0.9;
+        }
+    }
+}

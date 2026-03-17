@@ -1,0 +1,49 @@
+@use"../abstract/variables" as v;
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: v.$bg;
+    color: v.$text;
+}
+
+.header{
+    background: v.$primary;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.controls{
+    margin-bottom: 20px;
+
+    input,
+    select{
+        padding: 8px;
+        margin-right: 10px;
+    }
+}
+
+@media(max-width:768px){
+    .container{
+        grid-template-columns: 1fr;
+    }
+
+    .cart-panel{
+        order: -1;
+    }
+}
